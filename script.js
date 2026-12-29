@@ -1,5 +1,5 @@
 /* ===== EDIT YOUR DETAILS HERE ===== */
-const SHOP_WHATSAPP = "971529092126";
+const SHOP_WHATSAPP = "971508243258";
 const STAFF = [
   {name:"Muhammed Shihab", phone:"0521483700", photo:"staff-shihab.jpg", email:"shihabahlan@icloud.com", web:"https://shihabp-dot.github.io/shihabp"},
   {name:"Shaheem",     phone:"0589371182", photo:"staff-shaheem.jpg"},
