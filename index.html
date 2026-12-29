@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#a8000f">
+<title>Public Spare Parts Br.1 | Auto Spare Parts</title>
+<meta name="claude:search" content="A mobile-friendly auto spare parts shop website with a red theme, animated title, photo slideshow, background music, a parts list and a swipeable sales contact slider.">
+<meta name="description" content="Public Spare Parts Branch 1. Toyota, Nissan, Mitsubishi and Korean car parts, engine parts, batteries, oil, coolant, brake pads and shock absorbers.">
+<link rel="stylesheet" href="swiper-bundle.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<div id="splash">
+  <svg class="gear" viewBox="-50 -50 100 100" aria-hidden="true"></svg>
+  <p class="splash-name">PUBLIC SPARE PARTS</p>
+  <p class="splash-br">BRANCH 1</p>
+  <button id="enter" class="btn btn-red">Enter Shop &#9658;</button>
+  <button id="enter-quiet" class="link">Enter without music</button>
+</div>
+
+<div id="bg" aria-hidden="true">
+  <div style="background-image:url(shop-1.jpg)" class="on"></div>
+  <div style="background-image:url(shop-5.jpg)"></div>
+  <div style="background-image:url(shop-3.jpg)"></div>
+  <div style="background-image:url(shop-6.jpg)"></div>
+  <div style="background-image:url(shop-2.jpg)"></div>
+  <div style="background-image:url(shop-4.jpg)"></div>
+</div>
+
+<header>
+  <a href="#top" class="logo">PUBLIC <span>BR.1</span></a>
+  <nav><a href="#parts">Parts</a><a href="#team">Sales</a><a href="#visit">Visit</a></nav>
+  <button id="music" aria-label="Music on or off" aria-pressed="false"><i></i><i></i><i></i><i></i></button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <svg class="gear hero-gear" viewBox="-50 -50 100 100" aria-hidden="true"></svg>
+    <p class="arabic" dir="rtl" lang="ar">محل الجمهور لقطع الغيار</p>
+    <h1><span class="t1" data-split>PUBLIC</span><span class="t2" data-split>SPARE PARTS</span><span class="t3">BRANCH 1</span></h1>
+    <p class="lead">All kinds of parts for Toyota, Nissan, Mitsubishi and Korean cars</p>
+    <div class="row">
+      <a class="btn btn-red pulse" href="#team">Contact Sales Person</a>
+      <a class="btn btn-line" href="tel:025554809">Call Shop</a>
+    </div>
+  </section>
+
+  <div class="marquee" aria-label="Car makes"><div>TOYOTA ⚙ NISSAN ⚙ MITSUBISHI ⚙ KOREAN CARS ⚙ TOYOTA ⚙ NISSAN ⚙ MITSUBISHI ⚙ KOREAN CARS ⚙ </div></div>
+
+  <section id="parts" class="wrap">
+    <h2>What We Sell</h2>
+    <p class="sub">Replacement (duplicate) parts. Tap “Ask price” to message the shop.</p>
+    <div class="grid" id="products"></div>
+  </section>
+
+  <section id="team" class="red">
+    <div class="wrap">
+      <h2>Contact Our Sales Team</h2>
+      <p class="sub">Tap a face or swipe the cards</p>
+      <div id="picker" role="tablist"></div>
+      <div class="swiper" id="slider"><div class="swiper-wrapper" id="cards"></div></div>
+      <div class="arrows"><button class="prev" aria-label="Previous">&#10094;</button><button class="next" aria-label="Next">&#10095;</button></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Our Shop</h2>
+    <div class="swiper" id="gallery">
+      <div class="swiper-wrapper">
+        <img class="swiper-slide" src="shop-1.jpg" alt="Public Spare Parts shop, corner view">
+        <img class="swiper-slide" src="shop-5.jpg" alt="Shop front entrance" loading="lazy">
+        <img class="swiper-slide" src="shop-3.jpg" alt="Shop signboard" loading="lazy">
+        <img class="swiper-slide" src="shop-2.jpg" alt="Shop and parking" loading="lazy">
+        <img class="swiper-slide" src="shop-4.jpg" alt="Shop windows" loading="lazy">
+        <img class="swiper-slide" src="shop-6.jpg" alt="Wide view of the shop" loading="lazy">
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <section id="visit" class="wrap">
+    <h2>Visit &amp; Call</h2>
+    <div class="visit">
+      <a class="tile" href="https://maps.app.goo.gl/QejgSirF8yRDbBW19" target="_blank" rel="noopener"><b>📍 Shop Location</b><span>Open in Google Maps</span></a>
+      <a class="tile" href="tel:025554809"><b>☎ Shop Phone</b><span>02 555 4809</span></a>
+      <a class="tile" href="tel:+971529092126"><b>📱 Shop Mobile</b><span>+971 52 909 2126</span></a>
+      <a class="tile" href="https://wa.me/971529092126" target="_blank" rel="noopener"><b>💬 WhatsApp</b><span>Send your part details</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Public Spare Parts Br.1<br>Feedback: <a href="mailto:publicbr1@proton.me">publicbr1@proton.me</a></footer>
+<a id="fab" href="#team">👤 Sales</a>
+<button id="chat-toggle" aria-label="Send suggestions or feedback" aria-expanded="false" aria-controls="chat">
+  <svg class="i-chat" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="14" rx="2.5"/><path class="flap" d="M3 8l9 7 9-7"/></svg>
+  <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+
+<section id="chat" role="dialog" aria-label="Suggestions and feedback" inert>
+  <div class="chat-head"><b>Public Spare Parts Br.1</b><span>Suggestions &amp; feedback</span></div>
+  <form id="fb" class="pane">
+    <p class="ask-line">Tell us how we can serve you better.</p>
+    <select id="ftype" aria-label="Type of message"><option>Suggestion</option><option>Feedback</option><option>Complaint</option></select>
+    <div id="stars" role="group" aria-label="Rating"></div>
+    <input id="fname" placeholder="Your name" aria-label="Your name" required>
+    <input id="fphone" type="tel" placeholder="Phone (optional)" aria-label="Phone">
+    <textarea id="ftext" rows="3" placeholder="Write your message" aria-label="Your message" required></textarea>
+    <button class="go">Send by email ✉</button>
+    <p class="note" id="note">Opens your email app. Press Send there.<br>publicbr1@proton.me <button type="button" id="copy">Copy</button></p>
+  </form>
+</section>
+<audio id="bgm" src="bgm.mp3" loop preload="auto"></audio>
+
+<script src="gsap.min.js"></script>
+<script src="ScrollTrigger.min.js"></script>
+<script src="swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
